@@ -1,57 +1,37 @@
-<!-- Header Section -->
-<h1 align="center">Hi 👋, I'm Jay Sarvaiya!</h1>
-<h3 align="center">A passionate Developer from Ahmedabad, Gujarat, India</h3>
+<img src="assets/banner.svg" width="100%" alt="Jay Sarvaiya, web and mobile developer in Ahmedabad, India">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jayb3008&label=Profile%20views&color=0e75b6&style=flat" alt="jayb3008" />
-</p>
+Hi, I'm Jay. I build web and mobile apps with React, Next.js, React Native and Node.js, from the first screen to the server behind it. Most of my work is in private repositories, so the contribution graph below shows more than the public repo list does.
 
----
+<a href="mailto:jay32402@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-B02A3C?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/jay-sarvaiya-reactjs/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-1E2A5A?style=for-the-badge"></a>
 
-### 🌐 Socials
+## Crew13
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-sarvaiya-reactjs/))  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?logo=vercel&logoColor=white)](https://jaysarvaiya.xyz)  
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jay32402@gmail.com)
+[Crew13](https://github.com/jayb3008/crew13) is a 13-agent dev team for Claude Code that installs with one line. Type `/crew` and what you want. It picks the agents for the job and the right model for each task, so small jobs stay cheap.
 
----
+**Mac or Linux**
 
-### 🛠️ Tech Stack
+```bash
+curl -fsSL https://raw.githubusercontent.com/jayb3008/crew13/main/install.sh | bash
+```
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)  
-![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)  
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)  
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat-square&logo=next.js)  
-![React Native](https://img.shields.io/badge/-React%20Native-black?style=flat-square&logo=react)  
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js)  
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)  
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)  
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
+**Windows PowerShell**
 
----
+```powershell
+irm https://raw.githubusercontent.com/jayb3008/crew13/main/install.ps1 | iex
+```
 
-### 📊 GitHub Stats
+It's free and open source under the MIT licence. [Read the commands and options](https://github.com/jayb3008/crew13#commands).
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jayb3008&show_icons=true&theme=radical" />
-</p>
+## What I work with
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayb3008&layout=compact&theme=radical" />
-</p>
+<table>
+<tr><td><b>Web</b></td><td><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1E2A5A?style=for-the-badge&logo=javascript&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1E2A5A?style=for-the-badge&logo=typescript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-1E2A5A?style=for-the-badge&logo=react&logoColor=white"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-1E2A5A?style=for-the-badge&logo=nextdotjs&logoColor=white"></td></tr>
+<tr><td><b>Mobile</b></td><td><img alt="React Native" src="https://img.shields.io/badge/React%20Native-1E2A5A?style=for-the-badge&logo=react&logoColor=white"></td></tr>
+<tr><td><b>Backend</b></td><td><img alt="Node.js" src="https://img.shields.io/badge/Node.js-1E2A5A?style=for-the-badge&logo=nodedotjs&logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-1E2A5A?style=for-the-badge&logo=mongodb&logoColor=white"></td></tr>
+<tr><td><b>Tools</b></td><td><img alt="Git" src="https://img.shields.io/badge/Git-1E2A5A?style=for-the-badge&logo=git&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-1E2A5A?style=for-the-badge&logo=docker&logoColor=white"> <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-1E2A5A?style=for-the-badge&logo=claude&logoColor=white"></td></tr>
+</table>
 
----
+## Work with me
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jayb3008&theme=darkhub" />
-</p>
-
----
-
-### 💡 Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+Have a web or mobile app to build? Email [jay32402@gmail.com](mailto:jay32402@gmail.com) with what it should do and when you need it.
